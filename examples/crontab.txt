@@ -1,0 +1,9 @@
+# Sample crontab for `cronlens check examples/crontab.txt`
+# One expression per line; comments start with #.
+
+0 9 * * MON-FRI          # weekday standup reminder job
+*/15 * * * *             # health check every 15 minutes
+0 0 29 2 *               # leap-day report
+0 3 * * SUN              # weekly backup, Sundays 03:00
+0 0 31 2 *               # valid syntax, but lint flags NEVER_RUNS (Feb 31)
+99 * * * *               # INVALID on purpose: minute out of range
